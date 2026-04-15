@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Conseils | DECOR DARI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-crown"></i></span>
+                <span class="logo-text">DECOR DARI</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="produits.html">Produits</a></li>
+                <li><a href="personnaliser.html">Personnaliser</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-whatsapp" onclick="window.open('https://wa.me/212687133515', '_blank')">
+                    <i class="fab fa-whatsapp"></i>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="page-header-bg"></div>
+        <div class="page-header-content">
+            <span class="page-label">Inspiration</span>
+            <h1>Blog & <span class="text-gold">Conseils</span></h1>
+            <p>Tips et idées pour sublimer votre intérieur</p>
+        </div>
+    </section>
+
+    <section class="blog-section">
+        <div class="container">
+            <!-- Featured Article -->
+            <article class="blog-featured">
+                <div class="featured-image">
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1200&q=80" alt="Tendances 2024">
+                    <div class="featured-badge">Article à la une</div>
+                </div>
+                <div class="featured-content">
+                    <div class="blog-meta">
+                        <span class="blog-category">Tendances</span>
+                        <span class="blog-date">15 Avril 2024</span>
+                    </div>
+                    <h2>Les Tendances Décoration 2024 : Le Retour du Naturel</h2>
+                    <p>Découvrez les tendances qui marqueront cette année : matériaux nobles, couleurs terreuses, et le comeback du mobilier en bois massif et MDF premium...</p>
+                    <a href="#" class="btn btn-outline">Lire l'article</a>
+                </div>
+            </article>
+
+            <!-- Articles Grid -->
+            <div class="blog-grid" id="blogGrid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80" alt="Panneaux 3D">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Conseils</span>
+                            <span class="blog-date">10 Avril 2024</span>
+                        </div>
+                        <h3>Comment Choisir vos Panneaux 3D MDF</h3>
+                        <p>Guide complet pour sélectionner les panneaux adaptés à votre espace et votre style...</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80" alt="Entretien">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Entretien</span>
+                            <span class="blog-date">5 Avril 2024</span>
+                        </div>
+                        <h3>Entretenir vos Meubles MDF : Nos Astuces</h3>
+                        <p>Conseils pratiques pour préserver la beauté de vos meubles MDF des années durant...</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e35ca?w=600&q=80" alt="Couleurs">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Inspiration</span>
+                            <span class="blog-date">1 Avril 2024</span>
+                        </div>
+                        <h3>Les Couleurs Tendance pour vos Murs en 2024</h3>
+                        <p>Du beige chaud au vert sauge, découvrez les palettes qui subliment vos décors muraux...</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=600&q=80" alt="Bureau">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Aménagement</span>
+                            <span class="blog-date">28 Mars 2024</span>
+                        </div>
+                        <h3>Créer un Bureau Parfait en Télétravail</h3>
+                        <p>Conseils d'aménagement pour un espace de travail productif et esthétique...</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600&q=80" alt="Salon">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Design</span>
+                            <span class="blog-date">20 Mars 2024</span>
+                        </div>
+                        <h3>Minimalisme Luxueux : Moins c'est Plus</h3>
+                        <p>Comment adopter un style minimaliste sans sacrifier le confort et l'élégance...</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1551298370-9d3d53f6a6e2?w=600&q=80" alt="Chambre">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Chambre</span>
+                            <span class="blog-date">15 Mars 2024</span>
+                        </div>
+                        <h3>Tête de Lit en MDF : Idées Créatives</h3>
+                        <p>Inspirez-vous de nos réalisations pour créer une tête de lit unique...</p>
+                        <a href="#" class="read-more">Lire la suite <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Load More -->
+            <div class="load-more">
+                <button class="btn btn-secondary" id="loadMoreBtn">
+                    <span>Charger plus d'articles</span>
+                    <i class="fas fa-spinner"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 DECOR DARI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/212687133515" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

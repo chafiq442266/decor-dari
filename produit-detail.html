@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Produits | DECOR DARI</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-crown"></i></span>
+                <span class="logo-text">DECOR DARI</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="produits.html" class="active">Produits</a></li>
+                <li><a href="personnaliser.html">Personnaliser</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-whatsapp" onclick="window.open('https://wa.me/212687133515', '_blank')">
+                    <i class="fab fa-whatsapp"></i>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg"></div>
+        <div class="page-header-content">
+            <span class="page-label">Notre Collection</span>
+            <h1>Nos <span class="text-gold">Produits</span></h1>
+            <p>Découvrez notre gamme complète de mobilier et décoration MDF</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-page">
+        <div class="container">
+            <!-- Filters -->
+            <div class="filters-bar">
+                <div class="filter-groups">
+                    <div class="filter-group">
+                        <label>Catégorie</label>
+                        <select id="categoryFilter">
+                            <option value="all">Toutes les catégories</option>
+                            <option value="meubles">Meubles</option>
+                            <option value="tables">Tables Basses</option>
+                            <option value="bureaux">Bureaux</option>
+                            <option value="muraux">Décorations Murales</option>
+                            <option value="panneaux">Panneaux 3D</option>
+                            <option value="rangements">Rangements</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Style</label>
+                        <select id="styleFilter">
+                            <option value="all">Tous les styles</option>
+                            <option value="moderne">Moderne</option>
+                            <option value="classique">Classique</option>
+                            <option value="minimaliste">Minimaliste</option>
+                            <option value="luxe">Luxe</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>Couleur</label>
+                        <div class="color-filters">
+                            <button class="color-btn" data-color="blanc" style="background: #ffffff;"></button>
+                            <button class="color-btn" data-color="noir" style="background: #1a1a1a;"></button>
+                            <button class="color-btn" data-color="bois" style="background: #8b6914;"></button>
+                            <button class="color-btn" data-color="gris" style="background: #6b7280;"></button>
+                            <button class="color-btn" data-color="gold" style="background: linear-gradient(135deg, #ffd700, #b8860b);"></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Rechercher un produit...">
+                    <i class="fas fa-search"></i>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Products injected by JS -->
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-crown"></i>
+                        <span>DECOR DARI</span>
+                    </div>
+                    <p>L'élégance du MDF au service de votre intérieur.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Fquih Ben Salah</li>
+                        <li><i class="fas fa-phone"></i> 06 87 13 35 15</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DECOR DARI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/212687133515" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

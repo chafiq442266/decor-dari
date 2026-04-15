@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DECOR DARI | Décoration MDF Premium</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fas fa-crown"></i></span>
+                <span class="logo-text">DECOR DARI</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="produits.html">Produits</a></li>
+                <li><a href="personnaliser.html">Personnaliser</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-whatsapp" onclick="window.open('https://wa.me/212687133515', '_blank')">
+                    <i class="fab fa-whatsapp"></i>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-star"></i>
+                <span>Premium MDF Design</span>
+            </div>
+            <h1 class="hero-title">
+                Transformez Votre<br>
+                <span class="text-gold">Espace de Vie</span>
+            </h1>
+            <p class="hero-subtitle">
+                Découvrez notre collection exclusive de meubles et décoration MDF, 
+                alliant élégance intemporelle et artisanat marocain d'excellence.
+            </p>
+            <div class="hero-cta">
+                <a href="produits.html" class="btn btn-primary">
+                    <span>Découvrir la Collection</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="personnaliser.html" class="btn btn-outline">
+                    <span>Design Sur Mesure</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Projets Réalisés</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Sur Mesure</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">Fquih</span>
+                    <span class="stat-label">Ben Salah</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <div class="frame-corner top-left"></div>
+                        <div class="frame-corner top-right"></div>
+                        <div class="frame-corner bottom-left"></div>
+                        <div class="frame-corner bottom-right"></div>
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80" alt="Atelier DECOR DARI">
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-label">À Propos</span>
+                    <h2 class="section-title">L'Art du MDF<br><span class="text-gold">Redéfini</span></h2>
+                    <p class="about-text">
+                        Chez <strong>DECOR DARI</strong>, nous transformons le MDF en œuvres d'art fonctionnelles. 
+                        Basés à <strong>Fquih Ben Salah</strong>, nous combinons techniques modernes et 
+                        savoir-faire traditionnel pour créer des pièces uniques qui subliment votre intérieur.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-gem"></i>
+                            <span>Matériaux Premium</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-paint-brush"></i>
+                            <span>Finitions Luxe</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-ruler-combined"></i>
+                            <span>Sur Mesure</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shipping-fast"></i>
+                            <span>Livraison Rapide</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Nos Best-Sellers</span>
+                <h2 class="section-title">Pièces <span class="text-gold">Exclusives</span></h2>
+                <p class="section-subtitle">Sélection de nos créations les plus appréciées</p>
+            </div>
+            
+            <div class="products-grid" id="featuredProducts">
+                <!-- Products injected by JS -->
+            </div>
+            
+            <div class="section-footer">
+                <a href="produits.html" class="btn btn-secondary">
+                    <span>Voir Tous les Produits</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Collections</span>
+                <h2 class="section-title">Explorer par <span class="text-gold">Catégorie</span></h2>
+            </div>
+            <div class="categories-grid">
+                <a href="produits.html?cat=meubles" class="category-card large">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80" alt="Meubles">
+                    </div>
+                    <div class="category-overlay">
+                        <h3>Meubles</h3>
+                        <span>Tables, Chaises, Buffets</span>
+                    </div>
+                </a>
+                <a href="produits.html?cat=muraux" class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e35ca?w=400&q=80" alt="Décorations Murales">
+                    </div>
+                    <div class="category-overlay">
+                        <h3>Décorations Murales</h3>
+                    </div>
+                </a>
+                <a href="produits.html?cat=panneaux" class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&q=80" alt="Panneaux">
+                    </div>
+                    <div class="category-overlay">
+                        <h3>Panneaux 3D</h3>
+                    </div>
+                </a>
+                <a href="produits.html?cat=bureaux" class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=400&q=80" alt="Bureaux">
+                    </div>
+                    <div class="category-overlay">
+                        <h3>Bureaux</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Comment ça marche</span>
+                <h2 class="section-title">Votre Design <span class="text-gold">Personnalisé</span></h2>
+            </div>
+            <div class="process-steps">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon"><i class="fas fa-search"></i></div>
+                    <h3>Choisissez</h3>
+                    <p>Parcourez notre catalogue ou demandez un design sur mesure</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon"><i class="fas fa-palette"></i></div>
+                    <h3>Personnalisez</h3>
+                    <p>Sélectionnez couleurs, dimensions et finitions</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon"><i class="fas fa-hammer"></i></div>
+                    <h3>Nous Créons</h3>
+                    <p>Fabrication artisanale dans notre atelier</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <div class="step-icon"><i class="fas fa-home"></i></div>
+                    <h3>Livraison</h3>
+                    <p>Installation chez vous à Fquih Ben Salah</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-bg"></div>
+        <div class="cta-content">
+            <h2>Prêt à Transformer Votre Espace ?</h2>
+            <p>Contactez-nous maintenant pour une consultation gratuite</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/212687133515" class="btn btn-whatsapp-large" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Discuter sur WhatsApp</span>
+                </a>
+                <a href="tel:+212687133515" class="btn btn-phone">
+                    <i class="fas fa-phone"></i>
+                    <span>06 87 13 35 15</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-crown"></i>
+                        <span>DECOR DARI</span>
+                    </div>
+                    <p>L'élégance du MDF au service de votre intérieur. Artisanat premium à Fquih Ben Salah.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="produits.html">Produits</a></li>
+                        <li><a href="personnaliser.html">Personnaliser</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Fquih Ben Salah, Maroc</li>
+                        <li><i class="fas fa-phone"></i> 06 87 13 35 15</li>
+                        <li><i class="fas fa-envelope"></i> contact@decordari.ma</li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Recevez nos nouveautés et offres exclusives</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Votre email">
+                        <button type="submit"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DECOR DARI. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/212687133515" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
